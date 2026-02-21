@@ -1,0 +1,18 @@
+.hero-heading {
+  color: #fff;
+}
+
+.headline-line {
+  display: inline-block;
+  will-change: transform, filter;
+}
+
+@media (min-width: 1600px) {
+  .hero-container {
+    padding-left: 120px;
+    padding-right: 120px;
+  }
+  .heading-wrapper {
+    width: 1000px;
+  }
+}
